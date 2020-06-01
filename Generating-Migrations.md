@@ -1,4 +1,4 @@
-Using Monarch to generate migrations to [alter your database schema over time](https://en.wikipedia.org/wiki/Schema_migration) in a consistent manner. Migrations are stored as SQL files in the `yourproj/migrations` directory. The name of the file is of the form 1591005741522140093_create_table_users.sql, i.e. a UNIX timestamp identifying the migration followed by an underscore followed by the name of the migration.
+Using Monarch to generate migrations to [alter your database schema over time](https://en.wikipedia.org/wiki/Schema_migration) in a consistent manner. Migrations are stored as SQL files in the `yourproj/migrations` directory. The name of the file is of the form 1591005741522140093_create_table_users.sql, i.e. a [Unix timestamp](https://en.wikipedia.org/wiki/Unix_time) identifying the migration followed by an underscore followed by the name of the migration.
 
 #### Basic Syntax
 `monarch generate migration [subcommand] [ [additional subcommands] ... ] [argument] [ [additional args] ... ] `
@@ -8,7 +8,7 @@ The command `generate` can be shortened to `g` and `migration` can be shortened 
 
 For example, the following statement will generate a migration to create a table called my_table.
 ```
-monarch g m create table MyTable
+$ monarch g m create table MyTable
 ```
 
 The following examples will use the shortened form of the `generate` and `migration` commands.
@@ -19,7 +19,7 @@ Syntax:
 
 Example: generate a migration to create a table named `users`
 ```
-monarch g m create table users
+$ monarch g m create table users
 ```
 
 #### Create a table with columns
@@ -28,7 +28,7 @@ Syntax:
 
 Example: generate a migration to create a table named `users` with columns `given_name` and `family_name`
 ```
-monarch g m create table users givenName:varchar familyName:varchar
+$ monarch g m create table users givenName:varchar familyName:varchar
 ```
 
 #### Drop a table
@@ -37,7 +37,7 @@ Syntax:
 
 Example: generate a migration to drop a table named `users`
 ```
-monarch g m drop table users
+$ monarch g m drop table users
 ```
 
 #### Rename a table
@@ -46,7 +46,7 @@ Syntax:
 
 Example: generate a migration to rename a table from `old_name` to `new_name`
 ```
-monarch g m rename table oldName newName
+$ monarch g m rename table oldName newName
 ```
 
 #### Add columns to an existing table
@@ -55,7 +55,7 @@ Syntax:
 
 Example: generate a migration to add a column `email` to table `users`
 ```
-monarch g m add column users email:varchar
+$ monarch g m add column users email:varchar
 ```
 
 #### Drop columns from a table
@@ -64,7 +64,7 @@ Syntax:
 
 Example: generate a migration to drop column `email` from table `users`
 ```
-monarch g m drop column users email
+$ monarch g m drop column users email
 ```
 
 #### Rename columns in a table
@@ -73,7 +73,7 @@ Syntax:
 
 Example: generate a migration to rename column `given_name` to `first_name`
 ```
-monarch g m rename column users givenName:firstName
+$ monarch g m rename column users givenName:firstName
 ```
 
 #### Create an index on an existing table
@@ -82,5 +82,5 @@ Syntax:
 
 Example: generate a migration to create a default index on table `cars` column `color`
 ```
-monarch g m create index cars color
+$ monarch g m create index cars color
 ```
