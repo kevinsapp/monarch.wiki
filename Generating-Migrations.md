@@ -68,6 +68,15 @@ Example: generate a migration to drop column `email` from table `users`
 $ monarch g m drop column users email
 ```
 
+## Recast columns in a table (change a column's data type)
+Syntax:
+`monarch generate migration recast column [tableName] [ [colName:newType] ... ]`
+
+Example: generate a migration to recast data type for column `given_name` to `varchar`
+```
+$ monarch g m recast column users givenName:varchar
+```
+
 ## Rename columns in a table
 Syntax:
 `monarch generate migration rename column [tableName] [ [colName:newName] ... ]`
