@@ -108,3 +108,17 @@ Aliases: the `foreignkey` subcommand has the alias `fk`
 ```
 $ monarch g m add fk cars people
 ```
+
+## Drop a foreign key constraint from an existing table
+Syntax:
+`monarch generate migration drop foreignkey [childTableName] [parentTableName]`
+
+Example: generate a migration to drop a foreign key column and constraint from table `cars`
+```
+$ monarch g m drop foreignkey cars people
+```
+
+Aliases: the `foreignkey` subcommand has the alias `fk`
+```
+$ monarch g m drop fk cars people
+```
