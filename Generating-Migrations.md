@@ -94,3 +94,12 @@ Example: generate a migration to create a default index on table `cars` column `
 ```
 $ monarch g m create index cars color
 ```
+
+## Add a foreign key constraint to an existing table
+Syntax:
+`monarch generate migration create index [childTableName] [parentTableName]`
+
+Example: generate a migration to add a foreign key column and constraint on table `cars`
+```
+$ monarch g m add foreignkey cars people
+```
