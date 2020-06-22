@@ -103,3 +103,8 @@ Example: generate a migration to add a foreign key column and constraint on tabl
 ```
 $ monarch g m add foreignkey cars people
 ```
+
+Aliases: the `foreignkey` subcommand has the alias `fk`
+```
+$ monarch g m add fk cars people
+```
