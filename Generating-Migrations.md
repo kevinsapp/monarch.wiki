@@ -6,7 +6,7 @@ Monarch generates migrations to [alter your database schema over time](https://e
 ## Using Shortcut Aliases
 The command `generate` can be shortened to `g` and `migration` can be shortened to `m`.
 
-For example, the following statement will generate a migration to create a table called my_table.
+For example, the following statement will generate a migration to create a table named my_table.
 ```
 $ monarch g m create table MyTable
 ```
