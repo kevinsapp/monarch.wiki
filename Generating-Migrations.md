@@ -1,5 +1,7 @@
 Monarch is used to generate migrations to [alter your database schema over time](https://en.wikipedia.org/wiki/Schema_migration) in a consistent manner. Migrations are stored as SQL files in the `yourproj/migrations` directory. The name of the file is of the form 1591005741522140093_create_table_users.sql, i.e. a [Unix timestamp](https://en.wikipedia.org/wiki/Unix_time) identifying the migration followed by an underscore followed by the name of the migration.
 
+Monarch generates migrations to [alter your database schema over time](https://en.wikipedia.org/wiki/Schema_migration) in a consistent manner. Migration files are plain text SQL files stored in a <dir>/migrations directory. Migration file names have the form 1591005741522140093_create_table_users.sql, i.e., a [Unix timestamp](https://en.wikipedia.org/wiki/Unix_time) followed by an underscore followed by the name of the migration.
+
 # Basic Syntax
 `monarch generate migration [subcommand] [ [additional subcommands] ... ] [argument] [ [additional args] ... ] `
 
